@@ -1,0 +1,25 @@
+{
+  "name": "kreit-paysagiste",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "//": "Tout ce qui est nécessaire au build est en dependencies : les hébergeurs installent souvent sans les devDependencies, et next.config.ts + Tailwind exigent typescript et @tailwindcss/postcss au moment du build.",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/node": "^24.5.2",
+    "@types/nodemailer": "^7.0.1",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "next": "15.5.23",
+    "nodemailer": "^7.0.6",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2"
+  }
+}
